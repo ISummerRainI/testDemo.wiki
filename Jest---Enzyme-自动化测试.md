@@ -1,9 +1,9 @@
-### Jest、Enzyme 简介
+#### Jest、Enzyme 简介
 Jest 是 Facebook 发布的一个开源的、基于 Jasmine 框架的 JavaScript 单元测试工具。
 
 Enzyme 是 React 的测试类库。 Enzyme 提供了一套简洁强大的 API，并通过 jQuery 风格的方式进行DOM 处理，开发体验十分友好。
 
-### 普通方法测试
+#### 普通方法测试
 首先，使用`npm`安装Jest
 ```
     npm install --save-dev jest
@@ -54,7 +54,7 @@ Enzyme 是 React 的测试类库。 Enzyme 提供了一套简洁强大的 API，
 
 更多测试方法此处不做讨论，具体可以参考[Jest文档](https://jestjs.io/docs/zh-Hans/getting-started)
 
-### 在具体项目中的使用
+###+ 在具体项目中的使用
 下面来在实际的项目中使用Jest + Enzyme来进行测试。[测试Demo项目](https://github.com/ISummerRainI/testDemo)
 
 首先，使用`Create-React-App`来创建一个应用。<br>
@@ -261,3 +261,11 @@ jest默认会检索项目内的`*.test.js`,`*.test.jsx`形式的文件并执行�
 7、8两个用例使用但方法与上面相同，不再赘述。
 
 所有用例编写完成之后，执行`npm run test`可以看到所有用例都通过测试。
+
+#### 测试覆盖率
+
+在 `package.json` 文件的 `test` 命令修改为
+```
+    test: "jest --coverage"
+```
+执行 `npm run test`即可在用例执行信息后显示用例的覆盖率报告。
